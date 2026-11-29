@@ -1,14 +1,27 @@
-# GRAŃ — atlas szlaków górskich 3D
+<!-- header:start -->
+<h1 align="center">GRAŃ</h1>
 
-<!-- posters:start -->
 <p align="center">
-  <img src="docs/posters/windows.png" alt="GRAŃ – Windows" width="400">
-  <img src="docs/posters/android.png" alt="GRAŃ – Android" width="400">
-  <img src="docs/posters/ios.png" alt="GRAŃ – iPhone i iPad" width="400">
+  <a href="https://redzikowski.com/portfolio/gran-3d"><img src="docs/readme/icon.png" alt="GRAŃ" width="128" height="128"></a>
 </p>
 
-<p align="center"><a href="https://redzikowski.com/portfolio/gran-3d">redzikowski.com/portfolio/gran-3d</a></p>
-<!-- posters:end -->
+<p align="center">
+  <strong>Trójwymiarowy atlas gór na komputer i telefon: rzeczywisty model terenu, znakowane szlaki z OpenStreetMap, trasy z wariantami, mapy offline i punkty z komentarzami turystów.</strong><br>
+  <em>Trójwymiarowy atlas gór na komputer i telefon: rzeczywisty model terenu, znakowane szlaki z OpenStreetMap, trasy z wariantami, mapy offline i punkty z komentarzami turystów.</em>
+</p>
+
+<p align="center">
+  <a href="https://redzikowski.com/portfolio/gran-3d"><img alt="download" src="https://img.shields.io/github/v/release/BlackSingularities/gran-3d?label=download&color=fe7d37&filter=v*"></a>
+  <a href="https://buycoffee.to/adamredzikowski"><img alt="support buycoffee.to" src="https://img.shields.io/badge/support-buycoffee.to-ff5f5f"></a>
+  <img alt="Windows 10+" src="https://img.shields.io/badge/Windows-10%2B-0078D4">
+  <img alt="Android 8+" src="https://img.shields.io/badge/Android-8%2B-34A853">
+  <img alt="iPhone & iPad" src="https://img.shields.io/badge/iPhone%20%26%20iPad-iOS%2015%2B-555555">
+</p>
+
+<p align="center">
+  <img src="docs/readme/screenshot-1.webp" alt="GRAŃ" width="860">
+</p>
+<!-- header:end -->
 
 Natywny program dla Windows i Androida (Rust, wgpu, egui – ten sam kod na obu systemach): trójwymiarowy atlas gór łączący rzeczywisty model terenu z siecią znakowanych szlaków z OpenStreetMap, z narzędziami analitycznymi — wysokością względną, wyznaczaniem tras z wariantami, polem widoczności, linią wzroku, cieniami o dowolnej porze dnia i przelotem kamery nad trasą.
 
@@ -96,3 +109,15 @@ Zmienne do testów: `GRAN_WIZARD_PAGE=folder|limit|areas`, `GRAN_CAPTURE=plik.pn
 **Projekt i wykonanie: [redzikowski.com](https://redzikowski.com)**
 
 <a href="https://buycoffee.to/adamredzikowski" target="_blank"><img src="https://buycoffee.to/static/img/share/share-button-dark--pl.png" style="width: 351px; height: 92px" width="351" height="92" alt="Postaw kawę dla adamredzikowski na buycoffee.to"></a>
+
+## Plakaty
+
+<!-- posters:start -->
+<p align="center">
+  <img src="docs/posters/windows.png" alt="GRAŃ – Windows" width="400">
+  <img src="docs/posters/android.png" alt="GRAŃ – Android" width="400">
+  <img src="docs/posters/ios.png" alt="GRAŃ – iPhone i iPad" width="400">
+</p>
+
+<p align="center"><a href="https://redzikowski.com/portfolio/gran-3d">redzikowski.com/portfolio/gran-3d</a></p>
+<!-- posters:end -->
