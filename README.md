@@ -7,7 +7,7 @@
 
 <p align="center">
   <strong>Trójwymiarowy atlas gór na komputer i telefon: rzeczywisty model terenu, znakowane szlaki z OpenStreetMap, trasy z wariantami, mapy offline i punkty z komentarzami turystów.</strong><br>
-  <em>Trójwymiarowy atlas gór na komputer i telefon: rzeczywisty model terenu, znakowane szlaki z OpenStreetMap, trasy z wariantami, mapy offline i punkty z komentarzami turystów.</em>
+  <em>A 3D mountain atlas for computer and phone: a real terrain model, marked trails from OpenStreetMap, routes with alternatives, offline maps and points with hikers&#x27; comments.</em>
 </p>
 
 <p align="center">
