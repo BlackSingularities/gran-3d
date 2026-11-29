@@ -32,7 +32,32 @@
         "linia wzroku i panorama",
         "eksport GPX"
       ],
-      "meta": "Windows 10 i 11"
+      "meta": "Windows 10 i 11",
+      "en": {
+        "file": "windows-en.png",
+        "title": "Mountains *in three dimensions*",
+        "lead": "A real terrain model, marked trails, routes with alternatives, and sun and shadows at any time of day.",
+        "features": [
+          "3 m LiDAR and orthophotos",
+          "PTTK trails from OSM",
+          "PTTK times and GOT points",
+          "elevation profile",
+          "line of sight and panorama",
+          "GPX export"
+        ],
+        "meta": "Windows 10 and 11",
+        "shots": [
+          {
+            "caption": "Trail route with alternatives"
+          },
+          {
+            "caption": "Trails, weather and avalanches"
+          },
+          {
+            "caption": "Sun over Morskie Oko"
+          }
+        ]
+      }
     },
     {
       "platform": "android",
@@ -61,7 +86,32 @@
         "eksport GPX i FIT",
         "aktualizacje z redzikowski.com"
       ],
-      "meta": "Android 8+ · ARM 64-bit"
+      "meta": "Android 8+ · ARM 64-bit",
+      "en": {
+        "file": "android-en.png",
+        "title": "Mountains *in your pocket*",
+        "lead": "The same 3D atlas as on the computer: real terrain, marked trails, routes with alternatives, offline maps and points from other hikers.",
+        "features": [
+          "offline maps",
+          "points and comments",
+          "gestures and long press",
+          "48 h weather",
+          "GPX and FIT export",
+          "updates from redzikowski.com"
+        ],
+        "meta": "Android 8+ · ARM 64-bit",
+        "shots": [
+          {
+            "caption": "3D terrain and trails"
+          },
+          {
+            "caption": "Route with alternatives"
+          },
+          {
+            "caption": "Weather and avalanches"
+          }
+        ]
+      }
     },
     {
       "platform": "ios",
@@ -90,7 +140,35 @@
         "eksport GPX i FIT",
         "iPhone i iPad"
       ],
-      "meta": "iOS i iPadOS 15+ · instalacja przez AltStore lub Sideloadly"
+      "meta": "iOS i iPadOS 15+ · instalacja przez AltStore lub Sideloadly",
+      "en": {
+        "file": "ios-en.png",
+        "title": "Mountains *on your iPhone*",
+        "lead": "The same 3D atlas as on the computer and Android: real terrain, marked trails, routes with alternatives, offline maps and points from other hikers.",
+        "features": [
+          "offline maps",
+          "points and comments",
+          "gestures and long press",
+          "48 h weather",
+          "GPX and FIT export",
+          "iPhone and iPad"
+        ],
+        "meta": "iOS and iPadOS 15+ · install via AltStore or Sideloadly",
+        "shots": [
+          {
+            "caption": "3D terrain and trails"
+          },
+          {
+            "caption": "Points from hikers"
+          },
+          {
+            "caption": "Weather and avalanches"
+          }
+        ]
+      }
     }
-  ]
+  ],
+  "en": {
+    "label": "3D mountain atlas"
+  }
 }
