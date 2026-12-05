@@ -557,6 +557,9 @@ impl App {
                             if ui.add(theme::primary(&theme::ic(theme::icon::COFFEE, "Postaw kawę"))).clicked() {
                                 crate::platform::open_url(&"https://buycoffee.to/adamredzikowski");
                             }
+                            if ui.add(egui::Button::new("PayPal").min_size(egui::vec2(0.0, 34.0))).clicked() {
+                                crate::platform::open_url(&"https://paypal.me/AdamRedzikowski");
+                            }
                             if !crate::platform::MOBILE {
                                 ui.add_space(12.0);
                                 ui.label(theme::kicker(crate::i18n::tr("GRAŃ na telefonie")));
@@ -875,6 +878,9 @@ impl App {
                     ui.horizontal_wrapped(|ui| {
                         if ui.add(theme::primary(&theme::ic(theme::icon::COFFEE, "Postaw kawę"))).clicked() {
                             crate::platform::open_url("https://buycoffee.to/adamredzikowski");
+                        }
+                        if ui.add(egui::Button::new("PayPal").min_size(egui::vec2(0.0, 34.0))).clicked() {
+                            crate::platform::open_url("https://paypal.me/AdamRedzikowski");
                         }
                         if ui.add(egui::Button::new(theme::ic(theme::icon::BUG, "Zgłoś błąd lub sugestię")).min_size(egui::vec2(0.0, 34.0))).clicked() {
                             feedback = true;

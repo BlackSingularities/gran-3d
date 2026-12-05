@@ -13,6 +13,7 @@
 <p align="center">
   <a href="https://redzikowski.com/portfolio/gran-3d"><img alt="download" src="https://img.shields.io/github/v/release/BlackSingularities/gran-3d?label=download&color=fe7d37&filter=v*"></a>
   <a href="https://buycoffee.to/adamredzikowski"><img alt="support buycoffee.to" src="https://img.shields.io/badge/support-buycoffee.to-ff5f5f"></a>
+  <a href="https://paypal.me/AdamRedzikowski"><img alt="support PayPal" src="https://img.shields.io/badge/support-PayPal-0070ba"></a>
   <img alt="Windows 10+" src="https://img.shields.io/badge/Windows-10%2B-0078D4">
   <img alt="Android 8+" src="https://img.shields.io/badge/Android-8%2B-34A853">
   <img alt="iPhone & iPad" src="https://img.shields.io/badge/iPhone%20%26%20iPad-iOS%2015%2B-555555">
@@ -109,6 +110,7 @@ Zmienne do testów: `GRAN_WIZARD_PAGE=folder|limit|areas`, `GRAN_CAPTURE=plik.pn
 **Projekt i wykonanie: [redzikowski.com](https://redzikowski.com)**
 
 <a href="https://buycoffee.to/adamredzikowski" target="_blank"><img src="https://buycoffee.to/static/img/share/share-button-dark--pl.png" style="width: 351px; height: 92px" width="351" height="92" alt="Postaw kawę dla adamredzikowski na buycoffee.to"></a>
+<a href="https://paypal.me/AdamRedzikowski" target="_blank"><img src="https://img.shields.io/badge/PayPal-Wesprzyj%20przez%20PayPal-0070ba?style=for-the-badge&logo=paypal&logoColor=white" height="46" alt="Wesprzyj przez PayPal"></a>
 
 ## Plakaty
 
